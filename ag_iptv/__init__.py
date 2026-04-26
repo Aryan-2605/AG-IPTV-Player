@@ -1,0 +1,1 @@
+"""AG IPTV desktop application."""

@@ -1,0 +1,16 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+iptv_cache/
+build/
+dist/
+installer_output/
+legacy/
+.idea/
+.pytest_cache/
+.mypy_cache/
